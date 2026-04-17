@@ -1,0 +1,545 @@
+/* Universal selector(*) targets all elements on the page  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+ /* Navigation section */
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation bar (header) */
+header {
+    width: 100%;   
+    height: 4.5rem;
+    border-bottom: 1px solid rgb(0, 0, 0.3);
+    background-color: rgb(18, 14, 112);
+    position: sticky;
+    top: 0;
+    z-index: 50; 
+}
+
+header nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0 1rem;
+}
+
+/* Hide desktop navigation links and signup button on mobile */
+header .desktop-nav-links,
+header nav > a {
+    display: none;
+}
+
+/* logo styles for container */
+.logo {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.logo span:nth-child(1) {
+    background-color: rgb(38, 193, 227);
+    color:rgb(235, 230, 225);
+    display: flex;
+    width: 2rem;
+    height: 2rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 2rem;
+}
+
+.logo span:nth-child(2) {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: bisque;
+}
+
+/* mobile navigation dropdown */
+.mobile ul.mobile-dropdown {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color:bisque;
+    border-left: 1px solid rgb(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgb(0, 0, 0, 0.3);
+    border-top: 1px solid rgb(0, 0, 0, 0.3);
+    width: 60%;
+    max-width: 12rem;
+    height: calc(100vh - 4.5rem);
+    padding: 2rem 1rem;
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* mobile menu link styles */
+.mobile a {
+    color: black;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+/* fourth menu item (sign-up button) in mobile dropdown  */
+ul.mobile-dropdown li:nth-child(4) a {
+    background-color: rgb(38, 193, 227);
+    color: white;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 7px;
+}
+
+/* mobile menu toggle button */
+.mobile button {
+    font-size: 1.5rem;
+}
+
+/* Hero section */
+
+.hero {
+    width: 100%;
+    min-height:calc(100vh-4.5rem);
+    background-image: url(./images/18697.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem; 
+    
+}
+
+/* Dark overlay on hero background */
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(45, 43, 43, 0.3);
+}
+
+.hero h1 {
+    /* background-color: rgb(4, 4, 44); */
+    color:rgb(38, 193, 227);
+    z-index: 3;
+    text-align: end;
+    font-size:5rem;
+    /* , */
+}
+
+
+
+/* .hero h1:hover{
+    transform: 5deg;
+    scale: 2;
+} */
+
+.hero p {
+    z-index: 3;
+    color: white;
+    text-align: center;
+    width: 90%;
+    max-width: 30rem;
+    font-size: 1.2rem;
+
+}
+
+/* features */
+
+.features {
+    margin: 4rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.features-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.features-intro p{
+    font-size: 0.9rem;
+    text-align: center;
+    width: 90%;
+}
+
+.features-content {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 2rem
+}
+
+.features-content article {
+    background-color: rgb(18, 14, 112);
+    padding: 2rem 1rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    transition: transform 0.2s ease-in-out ;
+}
+
+.features-content h3 {
+    color: rgb(236, 232, 227);
+    font-size: 1.2rem;
+}
+
+.features-content p {
+    color: rgb(251, 247, 243);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    opacity: 90% ;
+}
+
+.features-content a {
+    background-color: rgb(38, 193, 227);
+    color: rgb(27, 28, 30);
+    align-self: flex-start;
+    padding: 0.7rem 2rem;
+    border-radius: 15px;
+}
+
+.features-content a:hover{
+    transform: translateX(20px);
+    background-color: coral;
+}
+
+
+.features-content article:hover{
+    transform: scale(1.2);
+}
+
+/* PRICING SECTION */
+
+/* pricing container */
+.pricing {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 4rem 0;
+    width: 100%;
+}
+
+.price-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.price-intro p {
+    text-align: center;
+    font-size: 0.9rem;
+    width: 90%;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    opacity: 90% ;
+}
+
+.price-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 1rem;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* individual pricing card */
+.price-content article {
+    background-color: rgb(38, 193, 227);
+    color: rgb(11, 10, 9);
+    border: 1px solid rgb(0, 0, 0, 0.3);
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border-radius: 15px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.price-content a {
+    background-color:rgb(4, 16, 106);
+    color: rgb(38, 193, 227);
+    align-self: flex-start;
+    font-size: 1rem;
+    padding: 0.7rem 2rem;
+    border-radius: 15px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.price-content a:hover {
+    transform: translateY(3px);
+}
+
+.price-content article:nth-child(2) {
+    background-color: rgb(4, 16, 106);
+    color: rgb(227, 235, 235);
+}
+
+.price-content article:nth-child(2) a {
+    background-color:rgb(38, 193, 227);
+    color: rgb(4, 16, 106);
+    align-self: flex-start;
+    font-size: 1rem;
+    padding: 0.7rem 2rem;
+    border-radius: 15px;
+    /* transition: transform 0.2s ease-in-out; */
+}
+
+.price-content article:hover {
+    transform: scale(1.2);
+}
+
+/* Contact Section */
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 4rem o;
+    width: 100%;
+}
+
+.contact-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.contact-intro p{
+    font-size:0.9rem;
+    text-align: center;
+    width: 90%;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* padding: 0 1rem; */
+    width: 100%;
+    max-width: 45rem;
+    margin:  0 auto;
+    padding: 2rem 1rem;
+    background-color: rgb(38, 193, 227);
+    border-radius: 15px;
+}
+
+.contact label {
+    color: navy;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.first-last,
+.email-course{
+    display: grid;
+    grid-template-columns: 1fr 1frkm ;
+    gap: 1rem;
+}
+
+.first-last > div,
+.email-course > {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.comment {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact form input,
+.contact form select {
+    outline: 0;
+    height: 2.5rem;
+    border-radius: 5px;
+    padding: 0 0.5rem;
+    border: 1px solid rgb(0, 0, 0, 0.3);
+}
+
+.comment textarea {
+    min-height: 7rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.contact button {
+    background-color: rgb(18, 14, 112);
+    color: rgb(38, 193, 227);
+    border: 1px solid rgb(0, 0, 0, 0.3);
+    padding: 0.9rem 3rem;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: filter 0.3s ease-in-out;
+    margin: 0.9rem 0;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    filter: brightness(0.9);
+}
+
+footer {
+    background-color: rgb(4, 16, 106);
+    color:rgb(38, 193, 227) ;
+    padding: 5rem;
+    text-align: center;
+}
+
+
+/* styles for screen 768px and wider (tablets and desktops) */
+
+@media (min-width: 768px){
+    /* home */
+    .hero p{
+        font-size: 1.3rem;
+    }
+
+    .hero h1 {
+    font-size: 2rem;
+    }
+
+    .hero {
+        min-height: 60vh;
+    }
+  /* features */
+    .features-content {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    /* pricing */
+    .price-content {
+        flex-direction: row;
+    }
+
+    .price-content article {
+        width: calc(100% / 3);
+    }
+
+    /* contact section */
+    .first-last,
+    .email-course {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact button {
+        align-self: center;
+    }
+}
+
+/* styles for screen 1000px and wider (desktops) */
+
+@media (min-width: 1000px) {
+    /* hide mobile nav */
+    .mobile {
+        display: none;
+    }
+
+    /* show desktops sign up botton */
+    header nav > a {
+        display: inline-block;
+    }
+
+    /* parent unordered list */
+    header .desktop-nav-links {
+        display: flex;
+        gap: 2rem;
+    }
+
+    header .desktop-nav-links a {
+        color: rgb(38, 193, 227);
+        font-weight: 600;
+        font-size: 0.95em;
+    }
+
+    header .desktop-nav-links a:hover{
+        /* background-color: red; */
+        color:bisque;
+    }
+
+    .desktop-nav-links li:nth-child(3){
+        position: relative;
+        margin-bottom: 0.2rem;
+    }
+
+       /* desktop dropdown */
+    .desktop-nav-links ul {
+        position: absolute;
+        left: 0;
+        /* top: 1.5rem; */
+        display:none;
+        flex-direction: column;
+        background-color:  rgb(131, 119, 122);
+        gap: 1rem;
+        width: fit-content;
+        padding: 2rem 1.5rem;
+        border: 1px solid rgb(41, 35, 35);
+    }
+
+    header nav > a { 
+        background-color:  rgb(38, 193, 227);
+        color: bisque;
+        padding: 0.5rem 2rem;
+        border-radius: 10px;
+        font-size: 1rem;
+        transition: filter 0.3s ease-in-out;
+
+    }
+
+    header nav > a:hover {
+        filter: brightness(90%);
+    }
+
+    .desktop-nav-links li:nth-child(3):hover ul {
+        display: flex;
+    }
+}
+
+/* hero */
+@media (min-width: 1000px){
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+}
+
+/* styles for screens 1500px and wider (large desktops) */
+@media (min-width: 1500px) {
+    header nav {
+        width: 90%;
+        max-width: 80rem;
+        margin: 0 auto;
+    }
+}
